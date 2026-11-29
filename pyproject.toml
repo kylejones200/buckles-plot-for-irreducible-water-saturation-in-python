@@ -1,27 +1,43 @@
 [project]
 name = "buckles-plot"
 version = "0.1.0"
-description = "Buckles plot for irreducible water saturation (porosity vs Sw with BVW isolines)"
-readme = "article.md"
+description = "Companion code for the Medium article 'Buckles Plot for Irreducible Water Saturation in Python': porosity-Sw crossplot with constant-BVW hyperbolas."
+readme = "README.md"
 requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Kyle Jones" }]
 dependencies = [
-    "pydantic>=2.10.0",
-    "pytest>=8.0",
     "matplotlib>=3.8",
     "numpy>=1.26",
-    "PyYAML>=6.0",
 ]
 
 [project.scripts]
-buckles-plot = "buckles_plot.plot:main"
+buckles-plot = "buckles_plot.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.11",
+]
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["buckles_plot"]
+packages = ["src/buckles_plot"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["article.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "PLR2004", "T201"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["PLR2004", "T201"]
+".pre-commit/**" = ["PLR2004"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["."]

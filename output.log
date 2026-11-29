@@ -1,0 +1,13 @@
+Synthetic log samples (article, seed 42)
+  pay         n=120  BVW mean 0.0402  std 0.0047  range 0.0296-0.0544
+  transition  n=80   BVW mean 0.0668  std 0.0230  range 0.0291-0.1152
+  water       n=80   BVW mean 0.1326  std 0.0458  range 0.0560-0.2088
+  figure: figures/buckles_plot_synthetic.png
+Rottweiler Sandstone zones A-J (KGS PfEFFER)
+  pay         n=5    BVW mean 0.0488  std 0.0068  range 0.0432-0.0616
+  transition  n=1    BVW mean 0.0882  std 0.0000  range 0.0882-0.0882
+  water       n=4    BVW mean 0.1591  std 0.0503  range 0.0950-0.2231
+  pay zones: A, B, C, D, E
+  transition zones: F
+  water zones: G, H, I, J
+  figure: figures/buckles_plot_rottweiler.png
