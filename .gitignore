@@ -1,31 +1,35 @@
-# Python bytecode
+# Python
 __pycache__/
-*.py[cod]
-*$py.class
-# Secrets 
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
 .env
+.env.local
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+# Secrets 
 .env.*
 !.env.example
-.env.local
 credentials.json
 secrets.json
 service-account*.json
 *.pem
 *.key
-# Python / packaging
-.venv/
-venv/
-*.egg-info/
-dist/
-build/
-# Jupyter
-.ipynb_checkpoints/
-# Node (if used)
-node_modules/
-# OS / editors
-.DS_Store
-.idea/
-.vscode/
 # macOS metadata on external volumes
 ._*
 .AppleDouble
